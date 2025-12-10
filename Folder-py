@@ -1,0 +1,8 @@
+
+km = float(input("km: "))
+
+m = km * 1000
+
+print(f"{m} m")
+
+print("ທ ເບບີ ໂສລະພົມ")
